@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Chirag Kumar - Software Developer portfolio showcasing backend engineering, Java, Spring Boot, Kafka, and scalable system design experience."
+    />
+    <title>Chirag Kumar | Software Developer</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="apple-touch-icon" href="images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav" aria-label="Main navigation">
+        <a href="#home" class="brand" aria-label="Chirag Kumar home">
+          <img class="brand-mark" src="images/img.png" alt="" />
+          <div class="brand-text">
+            <span class="brand-name">Chirag Kumar</span>
+            <span class="brand-tag">Portfolio</span>
+          </div>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-avatar-wrap">
+              <div class="avatar-ring">
+                <img class="avatar" src="images/img.png" alt="Portrait of Chirag Kumar" />
+              </div>
+            </div>
+
+            <h1>Hi, I&apos;m <span class="name-highlight">Chirag Kumar</span> <span class="wave">👋</span></h1>
+            <p class="title-role"><span class="typing-text" data-text="Software Developer" aria-label="Software Developer"><span aria-hidden="true">Software Developer</span></span></p>
+            <p class="lead">
+              Software Development Engineer experienced in building scalable,
+              high-performance enterprise applications, with a focus on backend
+              systems, data integrity, and efficient processing.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#experience">See My Work ✨</a>
+              <a class="btn btn-secondary" href="./Chirag-Resume.pdf" target="_blank" rel="noreferrer">Download Resume</a>
+            </div>
+
+            <div class="signature-row">
+              <a class="icon-btn" href="https://www.github.com/Chirag3536" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.22c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.49 0-.24-.01-1.03-.02-1.87-2.78.62-3.37-1.38-3.37-1.38-.46-1.2-1.12-1.52-1.12-1.52-.92-.64.07-.63.07-.63 1.01.07 1.54 1.07 1.54 1.07.9 1.57 2.37 1.12 2.95.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.06A9.33 9.33 0 0 1 12 6.86c.85 0 1.71.12 2.51.35 1.9-1.34 2.74-1.06 2.74-1.06.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.94-2.35 4.8-4.58 5.06.36.32.68.95.68 1.92 0 1.39-.01 2.5-.01 2.84 0 .28.18.6.69.49A10.23 10.23 0 0 0 22 12.22C22 6.58 17.52 2 12 2Z" fill="currentColor"/>
+                </svg>
+              </a>
+              <a class="icon-btn" href="https://www.linkedin.com/in/chirag-kumar-14b348200" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M6.94 8.5A1.56 1.56 0 1 1 6.92 5.38a1.56 1.56 0 0 1 .02 3.12ZM5.5 9.75h2.88v9.75H5.5V9.75Zm4.67 0h2.76v1.33h.04c.38-.72 1.31-1.48 2.7-1.48 2.9 0 3.43 1.9 3.43 4.38v6.52h-2.88v-6.1c0-1.45-.03-3.32-2.02-3.32-2.02 0-2.33 1.58-2.33 3.2v6.22H10.17V9.75Z" fill="currentColor"/>
+                </svg>
+              </a>
+              <a class="icon-btn" href="mailto:chiragkumar3536@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M3 6.75A2.75 2.75 0 0 1 5.75 4h12.5A2.75 2.75 0 0 1 21 6.75v10.5A2.75 2.75 0 0 1 18.25 20H5.75A2.75 2.75 0 0 1 3 17.25V6.75Zm2.34-.75 6.66 5.14 6.66-5.14H5.34Zm14.16 2.39-6.88 5.32a1 1 0 0 1-1.24 0L4.5 8.39v8.86c0 .41.34.75.75.75h13.5c.41 0 .75-.34.75-.75V8.39Z" fill="currentColor"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section alternate">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">About me</p>
+            <h2>Engineer focused on reliability, performance, and clean delivery.</h2>
+          </div>
+          <div class="about-grid">
+            <div class="card">
+              <p>
+                I’m a Software Development Engineer experienced in backend
+                engineering and problem-solving. I build reliable systems that balance
+                maintainability, performance, and business impact.
+              </p>
+              <p>
+                My experience includes enterprise trade validation, batch reconciliation,
+                and collateral management, as well as modernizing legacy systems with Spring Boot.
+              </p>
+            </div>
+            <div class="card highlight-card">
+              <h3>Core strengths</h3>
+              <ul>
+                <li>Reliable, production-focused backend design</li>
+                <li>Performance tuning and caching strategies</li>
+                <li>Asynchronous processing with Kafka and JMS</li>
+                <li>Enterprise system modernization</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Experience</p>
+            <h2>Professional journey</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item card">
+              <div class="timeline-head">
+                <div>
+                  <h3>High-Performance Transaction Management – PVL</h3>
+                  <p class="company">Tata Consultancy Services | Chennai, India</p>
+                </div>
+                <span class="timeline-date">Nov '25 – Present</span>
+              </div>
+
+              <ul class="job-list">
+                <li>Developed the HPTM-PVL pre-validation engine to prevent short-selling by enforcing trade validation rules.</li>
+                <li>Implemented caching mechanisms to reduce database load and improve validation performance.</li>
+                <li>Added idempotency handling to safely ignore duplicate requests and maintain logical exactly-once processing.</li>
+                <li>Integrated Apache Kafka and JMS queues for reliable and asynchronous trade processing.</li>
+                <li>Modernized a legacy JDBC-based system into a scalable Spring Boot architecture.</li>
+                <li>Improved system throughput from <b> 500 TPS to 2,000 TPS </b> through performance optimization, efficient caching, and streamlined transaction processing.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Reconciliation Tool</h3>
+                  <p class="company">Tata Consultancy Services | Chennai, India</p>
+                </div>
+                <span class="timeline-date">July '25 – Oct '25</span>
+              </div>
+              <ul class="job-list">
+                <li>Designed and implemented an end-of-day (EOD) reconciliation job using Spring Batch to identify missing or unmatched requests and retry them.</li>
+                <li>Integrated the Spring Batch workflow with Apache Kafka to improve processing consistency and recovery.</li>
+                <li>Developed a separate Spring Batch job to fulfill short-sell trades.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Collateral Management System</h3>
+                  <p class="company">Tata Consultancy Services | Chennai, India</p>
+                </div>
+                <span class="timeline-date">March '25 – Jun '25</span>
+              </div>
+              <ul class="job-list">
+                <li>Optimized business logic in the collateral management system, improving efficiency by <b>70%</b>.</li>
+                <li>Improved overall system performance and scalability by enhancing data processing and caching mechanisms.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section alternate">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Skills</p>
+            <h2>Technologies and engineering capabilities</h2>
+          </div>
+          <div class="skills-grid">
+            <div class="card skill-card">
+              <h3><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span>Languages</h3>
+              <div class="tag-list">
+                <span><b class="skill-mark mark-cpp" aria-hidden="true">C</b>C++</span>
+                <span><b class="skill-mark mark-java" aria-hidden="true">JV</b>Java</span>
+                <span><b class="skill-mark mark-python" aria-hidden="true">Py</b>Python</span>
+                <span><b class="skill-mark mark-js" aria-hidden="true">JS</b>JavaScript</span>
+              </div>
+            </div>
+
+            <div class="card skill-card">
+              <h3><span class="skill-symbol" aria-hidden="true">⚙</span>Frameworks &amp; Technologies</h3>
+              <div class="tag-list">
+                <span><b class="skill-mark mark-spring" aria-hidden="true">S</b>Spring Boot</span>
+                <span><b class="skill-mark mark-spring" aria-hidden="true">SB</b>Spring Batch</span>
+                <span><b class="skill-mark mark-kafka" aria-hidden="true">K</b>Apache Kafka</span>
+                <span><b class="skill-mark mark-jms" aria-hidden="true">↔</b>JMS</span>
+                <span><b class="skill-mark mark-ignite" aria-hidden="true">I</b>Ignite Cache</span>
+                <span><b class="skill-mark mark-ignite" aria-hidden="true">CM</b>Chronicle Map</span>
+              </div>
+            </div>
+
+            <div class="card skill-card">
+              <h3><span class="skill-symbol" aria-hidden="true">▰</span>Databases</h3>
+              <div class="tag-list">
+                <span><b class="skill-mark mark-mysql" aria-hidden="true">SQL</b>MySQL</span>
+                <span><b class="skill-mark mark-db" aria-hidden="true">DB</b>DBMS</span>
+                <span><b class="skill-mark mark-oracle" aria-hidden="true">OR</b>Oracle SQL</span>
+                <span><b class="skill-mark mark-mongo" aria-hidden="true">MG</b>MongoDB</span>
+              </div>
+            </div>
+
+            <div class="card skill-card">
+              <h3><span class="skill-symbol" aria-hidden="true">◇</span>Web Development</h3>
+              <div class="tag-list">
+                <span><b class="skill-mark mark-react" aria-hidden="true">R</b>React.js</span>
+                <span><b class="skill-mark mark-node" aria-hidden="true">N</b>Node.js</span>
+                <span><b class="skill-mark mark-html" aria-hidden="true">5</b>HTML</span>
+                <span><b class="skill-mark mark-css" aria-hidden="true">3</b>CSS</span>
+              </div>
+            </div>
+
+            <div class="card skill-card">
+              <h3><span class="skill-symbol" aria-hidden="true">⌘</span>DevOps &amp; Tools</h3>
+              <div class="tag-list">
+                <span><b class="skill-mark mark-git" aria-hidden="true">G</b>Git</span>
+                <span><b class="skill-mark mark-github" aria-hidden="true">GH</b>GitHub</span>
+                <span><b class="skill-mark mark-maven" aria-hidden="true">M</b>Maven</span>
+                <span><b class="skill-mark mark-docker" aria-hidden="true">D</b>Docker</span>
+                <span><b class="skill-mark mark-kubernetes" aria-hidden="true">K8</b>Kubernetes</span>
+                <span><b class="skill-mark mark-vscode" aria-hidden="true">VS</b>Visual Studio Code</span>
+                <span><b class="skill-mark mark-eclipse" aria-hidden="true">E</b>Eclipse</span>
+                <span><b class="skill-mark mark-postman" aria-hidden="true">P</b>Postman</span>
+                <span><b class="skill-mark mark-putty" aria-hidden="true">&gt;_</b>PuTTY</span>
+                <span><b class="skill-mark mark-winscp" aria-hidden="true">⇅</b>WinSCP</span>
+              </div>
+            </div>
+
+            <div class="card skill-card">
+              <h3><span class="skill-symbol" aria-hidden="true">✦</span>Generative AI</h3>
+              <div class="tag-list">
+                <span><b class="skill-mark mark-prompt" aria-hidden="true">✎</b>Prompt Engineering</span>
+                <span><b class="skill-mark mark-copilot" aria-hidden="true">AI</b>GitHub Copilot</span>
+                <span><b class="skill-mark mark-gemini" aria-hidden="true">✦</b>Google Gemini</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Education</p>
+            <h2>Academic background</h2>
+          </div>
+          <div class="education-grid">
+            <article class="card education-card education-featured">
+              <div class="edu-meta">
+                <div>
+                  <span class="education-level">Undergraduate degree</span>
+                  <h3>B.E. in Computer Science Engineering</h3>
+                  <p>Chandigarh University <span class="edu-location">Punjab, India</span></p>
+                </div>
+                <span class="edu-date">Aug ’20 – Jun ’24</span>
+              </div>
+              <p class="gpa"><span>GPA</span> 8.14 <span class="score-scale">/ 10.0</span></p>
+            </article>
+            <article class="card education-card">
+              <div class="edu-meta">
+                <div>
+                  <span class="education-level">Senior secondary</span>
+                  <h3>Class 12th</h3>
+                  <p>Doon Valley School <span class="edu-location">H.P., India</span></p>
+                </div>
+                <span class="edu-date">Apr ’19 – Mar ’20</span>
+              </div>
+              <p class="gpa"><span>CBSE score</span> 83%</p>
+            </article>
+            <article class="card education-card">
+              <div class="edu-meta">
+                <div>
+                  <span class="education-level">Secondary</span>
+                  <h3>Class 10th</h3>
+                  <p>Doon Valley School <span class="edu-location">H.P., India</span></p>
+                </div>
+                <span class="edu-date">Apr ’17 – Mar ’18</span>
+              </div>
+              <p class="gpa"><span>CBSE score</span> 80%</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section alternate">
+        <div class="container two-col-layout">
+          <div class="card cert-card">
+            <div class="section-heading small-heading">
+              <p class="eyebrow">Certifications</p>
+              <h2>Learning credentials</h2>
+            </div>
+            <ul class="plain-list">
+              <li>Confluent Developer Skills for Building Apache Kafka | Confluent | November 2026</li>
+              <li>Claude Certified Developer – Foundations | Anthropic | Sept. 2026 | <a class="certificate-link" href="https://drive.google.com/file/d/1TQyEMUyZH5yRAox40k04f0_FL5LqnZG6/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+              <li>Docker for Java Developers | Udemy | Sept. 2026 | <a class="certificate-link" href="https://ude.my/UC-3606d32d-7c94-4eb5-acc6-f9984e413f72" target="_blank" rel="noopener noreferrer">Certificate</a></li>
+              <li>Data Mining | NPTEL | April 2023</li>
+              <li>Programming Fundamentals | Coursera | April 2022</li>
+            </ul>
+          </div>
+
+          <div class="card cert-card">
+            <div class="section-heading small-heading">
+              <p class="eyebrow">Achievements</p>
+              <h2>Recognitions</h2>
+            </div>
+            <ul class="plain-list">
+              <li>Received the <b>Star of the Month</b> award twice for outstanding performance at <b>TCS</b>.</li>
+              <li>Solved 450+ data structures and algorithms problems on Coding Ninjas.</li>
+              <li>Solved 400+ problems on LeetCode.</li>
+              <li>Won a bronze medal in a mathematics olympiad in 2018.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section enquiry-section" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Enquiry</p>
+            <h2>Let&apos;s connect</h2>
+          </div>
+
+          <div class="contact-layout">
+            <aside class="contact-card card">
+              <div class="contact-intro">
+                <span class="availability"><span></span> Open to opportunities</span>
+                <h3>Chirag Kumar</h3>
+                <p>Software Developer</p>
+              </div>
+              <div class="contact-links">
+                <a href="tel:+918091215143"><span class="contact-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.5.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17.9 17.9 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.5 1 1 0 0 1-.2 1z"/></svg></span><span>+91 8091215143</span></a>
+                <a href="mailto:chiragkumar3536@gmail.com"><span class="contact-link-icon" aria-hidden="true"><svg class="outline-icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span>chiragkumar3536@gmail.com</span></a>
+                <a href="https://www.linkedin.com/in/chirag-kumar-14b348200" target="_blank" rel="noreferrer"><span class="contact-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3zm6.2 0h3.6v1.6h.1A4 4 0 0 1 16.8 8c4 0 4.7 2.6 4.7 6V21h-3.8v-6.2c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9.5z"/></svg></span><span>LinkedIn</span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
+                <a href="https://www.github.com/Chirag3536" target="_blank" rel="noreferrer"><span class="contact-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.4.7-4.1-1.4-4.1-1.4-.5-1.3-1.2-1.6-1.2-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.4-5.5-6.1 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.7-2.8 5.7-5.5 6 .4.3.8 1 .8 2v3.3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9z"/></svg></span><span>GitHub</span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
+                <a href="https://leetcode.com/chiragkumar3536/" target="_blank" rel="noreferrer"><span class="contact-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 3.1 7 10.8a4.2 4.2 0 0 0 0 5.9l2.2 2.2a4.2 4.2 0 0 0 5.9 0l1.5-1.5 1.8 1.8-1.5 1.5a6.8 6.8 0 0 1-9.6 0L5.1 18a6.8 6.8 0 0 1 0-9.6l7.7-7.7zM11 13h10v2.6H11zM14 7l5.5 5.5-1.8 1.8-5.5-5.5z"/></svg></span><span>LeetCode</span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
+              </div>
+              <p class="contact-note">Have a project in mind? I&apos;d love to hear about it.</p>
+            </aside>
+
+            <div class="enquiry-box card">
+              <form class="enquiry-form" action="https://formspree.io/f/xnpdyvea" method="POST">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required />
+                  </div>
+
+                  <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required />
+                  </div>
+
+                  <div class="field full-width">
+                    <label for="subject">Subject</label>
+                    <input id="subject" name="_subject" type="text" placeholder="Project inquiry / job opportunity" required />
+                  </div>
+
+                  <div class="field full-width">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your requirement..." required></textarea>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-btn">Send Enquiry</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Chirag Kumar. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
